@@ -23,7 +23,7 @@ GetMagnitude | Returns a flaot containing the magnitude of a vector
 Lerp | Returns a linearly interpolated Vector2 given its parameters
 -------------------------
 
-### Member Functions
+### Operators
 
 Operator | Description
 ---------|-------------
