@@ -6,7 +6,7 @@ You're reading the wiki for the TerrehbyteMathLibrary! Please be advised that th
 
 In the following, you'll find links with documentation explaining basic usage of each of the classes included in this math library.
 
-Vector2
+[Vector2](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector2)
 
 Vector3
 
