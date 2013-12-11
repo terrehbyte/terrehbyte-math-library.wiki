@@ -16,4 +16,4 @@ In the following, you'll find links with documentation explaining basic usage of
 
 [Matrix4](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Matrix4)
 
-General Math Functions
+[General Math Functions](https://github.com/terrehbyte/terrehbyte-math-library/wiki/General-Math-Functions)
