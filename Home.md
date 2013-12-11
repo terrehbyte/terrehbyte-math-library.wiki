@@ -1,6 +1,6 @@
 # Welcome
 
-You're reading the wiki for the TerrehbyteMathLibrary! Please be advised that this math library is currently a work in progress and should not be used in programs for release into the public domain. If anything, this library serves as a learning tool for other students to look at and compare with their own work in hopes of improving their own code. Others are encouraged to contribute.
+You're reading the wiki for the TerrehbyteMathLibrary! Please be advised that this math library is currently a work in progress and should not be used in programs in the production environment. If anything, this library serves as a learning tool for other students to look at and compare with their own work in hopes of improving their own code. Others are encouraged to contribute.
 
 # Documentation
 
