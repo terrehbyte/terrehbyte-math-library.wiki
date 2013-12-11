@@ -21,7 +21,7 @@ GetDotProduct | Returns a float containing the Dot Product of two Vector2 instan
 GetNormal | Returns a Vector2 containing a normalized vector
 GetMagnitude | Returns a flaot containing the magnitude of a vector
 Lerp | Returns a linearly interpolated Vector2 given its parameters
--------------------------
+--
 
 ### Operators
 
