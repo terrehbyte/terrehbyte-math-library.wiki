@@ -19,7 +19,7 @@ Matrix3() | Constructor
 Transpose | Returns a Matrix3 containing the transpose
 PointTransform | Returns a Matrix3 containing a point transformed by the matrix
 MakeIdentityMatrix | Assigns and returns the values of the identity matrix
-Scale | Returns a point scaled by the matrix
+Scale | Applies the transformation matrix to the returned vector using the scaling formula
 MakeXRotationMatrix | Returns a X-rotation matrix that can transform points by 'X' radians
 MakeYRotationMatrix | Returns a Y-rotation matrix that can transform points by 'Y' radians
 MakeZRotationMatrix | Returns a Z-rotation matrix that can transform points by 'Z' radians
