@@ -17,7 +17,7 @@ Function | Description
 ---------|-------------
 Vector2() | Constructor
 ~Vector() | Deconstructor
-GetDotProduct | Returns a float containing the Dot Product of two Vector2 instances
+[GetDotProduct](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector2----GetDotProduct) | Returns a float containing the Dot Product of two Vector2 instances
 GetNormal | Returns a Vector2 containing a normalized vector
 GetMagnitude | Returns a flaot containing the magnitude of a vector
 Lerp | Returns a linearly interpolated Vector2 given its parameters
