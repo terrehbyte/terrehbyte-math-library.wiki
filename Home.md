@@ -10,10 +10,10 @@ In the following, you'll find links with documentation explaining basic usage of
 
 [Vector3](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector3)
 
-Vector4
+[Vector4](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector4)
 
-Matrix3x3
+[Matrix3](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Matrix3)
 
-Matrix4x4
+[Matrix4](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Matrix4)
 
 General Math Functions
