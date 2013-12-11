@@ -8,7 +8,7 @@ In the following, you'll find links with documentation explaining basic usage of
 
 [Vector2](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector2)
 
-Vector3
+[Vector3](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector3)
 
 Vector4
 
