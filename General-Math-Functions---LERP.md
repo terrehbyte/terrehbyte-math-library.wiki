@@ -1,5 +1,5 @@
 ## Description
-This function returns a float containing the "Dot Product" of two Vector2 objects: the instance calling said function and the instance provided as the argument.
+This function takes in three values that serve as the beginning point, ending point, and interpolation value respectively.
 
 ## Usage
 
