@@ -6,14 +6,14 @@ You're reading the wiki for the TerrehbyteMathLibrary! Please be advised that th
 
 In the following, you'll find links with documentation explaining basic usage of each of the classes included in this math library.
 
-[Vector2](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector2)
+Class | Description
+-------|------------------
+[Vector2](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector2) | Representation of 2D point
+[Vector3](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector3) | Representation of 3D point
+[Vector4](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector4) | Representation of 2D or 3D point
+[Matrix3](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Matrix3) | 3x3 Transformation Matrix
+[Matrix4](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Matrix4) | 4x4 Transformation Matrix
+--
 
-[Vector3](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector3)
-
-[Vector4](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Vector4)
-
-[Matrix3](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Matrix3)
-
-[Matrix4](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Matrix4)
-
+## Other
 [General Math Functions](https://github.com/terrehbyte/terrehbyte-math-library/wiki/General-Math-Functions)
