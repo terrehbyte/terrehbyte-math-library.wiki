@@ -9,16 +9,21 @@ This function returns a float containing the "Dot Product" of two Vector2 object
 void main()
 {
 	// Create one of two Vector2 & populate
-	Vector2::Vector2 MyTestVector2;
+	tbyte::Vector2 MyTestVector2;
 	MyTestVector2.fX = 55;
 	MyTestVector2.fY = 65;
 
 	// Create the other Vector2 & populate	
-	Vector2::Vector2 MyOtherTestVector;
+	tbyte::Vector2 MyOtherTestVector;
 	MyOtherTestVector2.fX = 65;
 	MyOtherTestVector2.fY = 45;
 	
 	// Call GetDotProduct
 	MyTestVector2.GetDotProduct(MyOtherTestVector);
 }
+```
+
+Output:
+```
+6500
 ```
