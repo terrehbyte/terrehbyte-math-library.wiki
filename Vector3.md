@@ -18,6 +18,7 @@ Function | Description
 ---------|-------------
 Vector3() | Constructor
 ~Vector() | Deconstructor
+GetEulerAngle | Returns the angle formed by the projection of two Vector3 instances
 GetDotProduct | Returns a float containing the Dot Product of two Vector3 instances
 GetCrossProduct | Returns a float containing the Cross Product of two Vector3 instances
 GetNormal | Returns a Vector3 containing a normalized vector
