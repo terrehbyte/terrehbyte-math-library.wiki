@@ -39,4 +39,8 @@ Operator | Description
 / , /= | Returns a Matrix4 with the divisor of a scalar dividing against all data members
 =      | Assigns and returns the Matrix4 with another Matrix4
 ==     | Returns a bool indicating whether or not two Matrix4 are the alike
+>      | Returns a bool indicating whether all left-term elements are greater than all right-term elements
+<      | Returns a bool indicating whether all left-term elements are less than all right-term elements
+>=      | Returns a bool indicating whether all left-term elements are greater and/or equal to than all right-term elements
+< =     | Returns a bool indicating whether all left-term elements are less than and/or equal to all right-term elements
 --
