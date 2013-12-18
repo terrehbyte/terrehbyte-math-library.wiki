@@ -15,5 +15,6 @@ Class | Description
 [Matrix4](https://github.com/terrehbyte/terrehbyte-math-library/wiki/Matrix4) | 4x4 Transformation Matrix
 --
 
-## Other
-[General Math Functions](https://github.com/terrehbyte/terrehbyte-math-library/wiki/General-Math-Functions)
+Static | Description
+-------------|------------
+[General Math Functions](https://github.com/terrehbyte/terrehbyte-math-library/wiki/General-Math-Functions) | General useful math functions
