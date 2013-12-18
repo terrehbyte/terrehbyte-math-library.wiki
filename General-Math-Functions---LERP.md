@@ -15,7 +15,7 @@ void main()
 	
 	// Call LERP w/ an interpolation value of 0.5 (meaning half way)
 	float fMiddle = LERP(fBeginning, fEnding, 0.5);
-	cout << fMiddle;
+	std::cout << fMiddle;
 }
 ```
 
