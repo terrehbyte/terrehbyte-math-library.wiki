@@ -23,9 +23,9 @@ MakeIdentityMatrix | Assigns and returns the values of the identity matrix
 MakeOGLOrthoProjMatrix | Assigns and returns the values of OpenGL's Orthographic Projection matrix
 MakeOrthoProjMatrix | Assigns and returns the values of Scratch a Pixel's Orthographic Projection matrix
 Scale | Applies the transformation matrix to the returned vector using the scaling formula
-MakeXRotationMatrix | Returns a X-rotation matrix that can transform points by 'X' radians
-MakeYRotationMatrix | Returns a Y-rotation matrix that can transform points by 'Y' radians
-MakeZRotationMatrix | Returns a Z-rotation matrix that can transform points by 'Z' radians
+MakeXRotationMatrix | Returns a X-rotation matrix that can transform points using given angle in radians
+MakeYRotationMatrix | Returns a Y-rotation matrix that can transform points using given angle in radians
+MakeZRotationMatrix | Returns a Z-rotation matrix that can transform points using given angle in radians
 --
 
 ### Operators
