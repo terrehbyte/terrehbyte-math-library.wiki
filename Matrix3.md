@@ -17,12 +17,12 @@ Function | Description
 Matrix3() | Constructor
 ~Matrix3() | Deconstructor
 Transpose | Returns a Matrix3 containing the transpose
-PointTransform | Returns a Matrix3 containing a point transformed by the matrix
+VectorTransform | Returns a vector that is transformed by the current matrix
 MakeIdentityMatrix | Assigns and returns the values of the identity matrix
 Scale | Applies the transformation matrix to the returned vector using the scaling formula
-MakeXRotationMatrix | Returns a X-rotation matrix that can transform points by 'X' radians
-MakeYRotationMatrix | Returns a Y-rotation matrix that can transform points by 'Y' radians
-MakeZRotationMatrix | Returns a Z-rotation matrix that can transform points by 'Z' radians
+MakeXRotationMatrix | Returns a X-rotation matrix that can transform points using given angle in radians
+MakeYRotationMatrix | Returns a Y-rotation matrix that can transform points using given angle in radians
+MakeZRotationMatrix | Returns a Z-rotation matrix that can transform points using given angle in radians
 --
 
 ### Operators
