@@ -7,8 +7,8 @@ Vector2 is a class intended for use in denoting points and vectors in 2D space.
 
 Member | Description
 -------|------------
-fX | Float representing X-coordinate
-fY | Float representing Y-coordinate
+m_fX | Float representing X-coordinate
+m_fY | Float representing Y-coordinate
 --
 
 ### Member Functions
