@@ -7,10 +7,10 @@ Vector4 is a class intended for use in denoting points and vectors in 2D or 3D s
 
 Member | Description
 -------|------------
-fW | Float representing W-coordinate
-fX | Float representing X-coordinate
-fY | Float representing Y-coordinate
-fZ | Float representing Z-coordinate
+m_fW | Float representing W-coordinate
+m_fX | Float representing X-coordinate
+m_fY | Float representing Y-coordinate
+n_fZ | Float representing Z-coordinate
 --
 
 ### Member Functions
