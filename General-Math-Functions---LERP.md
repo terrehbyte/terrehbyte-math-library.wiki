@@ -6,6 +6,7 @@ This function takes in three values that serve as the beginning point, ending po
 Source:
 ```
 #include <iostream>
+#include "TerrehbyteMath.h"
 
 void main()
 {
@@ -14,7 +15,7 @@ void main()
 	float fEnding = 10;
 	
 	// Call LERP w/ an interpolation value of 0.5 (meaning half way)
-	float fMiddle = LERP(fBeginning, fEnding, 0.5);
+	float fMiddle = tbyte::LERP(fBeginning, fEnding, 0.5);
 	std::cout << fMiddle;
 }
 ```
