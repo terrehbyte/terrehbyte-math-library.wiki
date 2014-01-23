@@ -5,6 +5,7 @@ This function returns a float containing the "Dot Product" of two Vector2 object
 
 ```
 #include <iostream>
+#include "TerrehbyteMath.h"
 
 void main()
 {
