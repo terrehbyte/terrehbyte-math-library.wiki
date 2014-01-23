@@ -7,9 +7,9 @@ Vector3 is a class intended for use in denoting points and vectors in 3D space.
 
 Member | Description
 -------|------------
-fX | Float representing X-coordinate
-fY | Float representing Y-coordinate
-fZ | Float representing Z-coordinate
+m_fX | Float representing X-coordinate
+m_fY | Float representing Y-coordinate
+m_fZ | Float representing Z-coordinate
 --
 
 ### Member Functions
