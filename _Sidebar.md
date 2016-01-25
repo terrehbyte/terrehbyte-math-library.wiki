@@ -1,6 +1,6 @@
 *Table of Contents*
 
-**Classes**  
+**Structures**  
 
 *Vectors*  
 [Vector2](Vector2)  
